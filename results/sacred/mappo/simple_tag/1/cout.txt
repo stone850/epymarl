@@ -1,0 +1,97 @@
+[INFO 18:36:40] pymarl Running command 'my_main'
+[INFO 18:36:40] pymarl Started run with ID "1"
+[DEBUG 18:36:40] pymarl Starting Heartbeat
+[DEBUG 18:36:40] my_main Started
+[INFO 18:36:40] my_main Experiment Parameters:
+[INFO 18:36:40] my_main 
+
+{   'action_selector': 'soft_policies',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'pi_logits',
+    'batch_size': 1,
+    'batch_size_run': 1,
+    'buffer_cpu_only': True,
+    'buffer_size': 1,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'critic_type': 'cv_critic',
+    'entropy_coef': 0.001,
+    'env': 'mpe2',
+    'env_args': {   'common_reward': True,
+                    'continuous_actions': False,
+                    'ego_agents': [   'adversary_0',
+                                      'adversary_1',
+                                      'adversary_2'],
+                    'key': 'simple_tag',
+                    'opponent_agents': [   'agent_0'],
+                    'opponent_policy': 'random',
+                    'reward_scalarisation': 'sum',
+                    'scenario': 'simple_tag',
+                    'seed': 0,
+                    'time_limit': 10},
+    'epochs': 4,
+    'eps_clip': 0.2,
+    'evaluate': False,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 128,
+    'hypergroup': None,
+    'label': 'default_label',
+    'learner': 'ppo_learner',
+    'learner_log_interval': 10,
+    'load_step': 0,
+    'local_results_path': 'results',
+    'log_interval': 30,
+    'lr': 0.0003,
+    'mac': 'basic_mac',
+    'mask_before_softmax': True,
+    'name': 'smoke_mpe2',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'q_nstep': 5,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 10,
+    'save_model': False,
+    'save_model_interval': 50000,
+    'save_replay': False,
+    'seed': 0,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 30,
+    'target_update_interval_or_tau': 0.01,
+    'test_greedy': True,
+    'test_interval': 30,
+    'test_nepisode': 1,
+    'use_cuda': False,
+    'use_rnn': True,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+Process Process-1:
+Traceback (most recent call last):
+  File "/home/stone/anaconda3/envs/marl-mpe2/lib/python3.10/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/stone/anaconda3/envs/marl-mpe2/lib/python3.10/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/stone/opponent_modeling/gl-dgom-experiments/src/runners/parallel_runner.py", line 290, in env_worker
+    env = env_fn.x()
+  File "/home/stone/opponent_modeling/gl-dgom-experiments/src/envs/__init__.py", line 40, in mpe2_fn
+    return MPE2Wrapper(**kwargs)
+  File "/home/stone/opponent_modeling/gl-dgom-experiments/src/envs/mpe2_wrapper.py", line 63, in __init__
+    self._env = scenario_module.parallel_env(**env_kwargs)
+  File "/home/stone/anaconda3/envs/marl-mpe2/lib/python3.10/site-packages/pettingzoo/utils/conversions.py", line 14, in par_fn
+    env = env_fn(**kwargs)
+  File "/home/stone/anaconda3/envs/marl-mpe2/lib/python3.10/site-packages/mpe2/_mpe_utils/simple_env.py", line 27, in env
+    env = raw_env(**kwargs)
+TypeError: raw_env.__init__() got an unexpected keyword argument 'key'

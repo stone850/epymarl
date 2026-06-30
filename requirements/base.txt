@@ -1,0 +1,6 @@
+# Base EPyMARL dependencies.
+#
+# Source of truth: ../requirements.txt from this fork. Most versions are not
+# pinned upstream; do not add pins here until docs/DEPENDENCY_MATRIX.md records
+# the tested Python/PyTorch/CUDA combination.
+-r ../requirements.txt

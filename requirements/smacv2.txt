@@ -1,0 +1,18 @@
+-r base.txt
+
+# SMACv2 dependencies.
+#
+# Local env_requirements.txt currently lists:
+#   pysc2==3.0.0
+#   s2clientprotocol==4.10.1.75800.0
+#   git+https://github.com/oxwhirl/smacv2.git
+#
+# Keep these commented until marl-smacv2 validates Python, protobuf,
+# s2clientprotocol, SMACv2 commit, and StarCraft II binary/map compatibility.
+# Do not download StarCraft II assets from a pip requirements file.
+#
+# TODO(marl-smacv2): pin a tested SMACv2 commit instead of git main.
+# TODO(marl-smacv2): enable after validation:
+# pysc2==3.0.0
+# s2clientprotocol==4.10.1.75800.0
+# git+https://github.com/oxwhirl/smacv2.git@<validated-commit>

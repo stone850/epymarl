@@ -1,0 +1,13 @@
+ARG BASE_IMAGE=python:3-slim
+FROM ${BASE_IMAGE}
+
+WORKDIR /workspace/gl-dgom-experiments
+
+COPY requirements.txt requirements.txt
+COPY requirements requirements
+
+# GRF assets are intentionally not downloaded here. Confirm the package and
+# runtime requirements before enabling full installation.
+RUN pip install --no-cache-dir -r requirements/grf.txt
+
+CMD ["bash"]

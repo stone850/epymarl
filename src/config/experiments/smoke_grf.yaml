@@ -1,0 +1,7 @@
+name: "smoke_grf"
+algorithm: "mappo"
+env_config: "grf"
+seed: 0
+t_max: 1000
+test_nepisode: 2
+test_interval: 500

@@ -1,0 +1,13 @@
+-r base.txt
+
+# Google Research Football dependencies.
+#
+# GRF has native build/system dependencies and uses legacy Gym. Keep the pip
+# package commented until marl-grf validates Python, compiler, Boost, SDL2,
+# OpenGL/headless rendering, and gym compatibility.
+#
+# TODO(marl-grf): document required apt packages separately; do not install
+# system packages from this file.
+# TODO(marl-grf): enable after validation:
+# gfootball
+# gym<=0.21.0

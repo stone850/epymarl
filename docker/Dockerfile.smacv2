@@ -1,0 +1,13 @@
+ARG BASE_IMAGE=python:3-slim
+FROM ${BASE_IMAGE}
+
+WORKDIR /workspace/gl-dgom-experiments
+
+COPY requirements.txt requirements.txt
+COPY requirements requirements
+
+# StarCraft II assets are intentionally not downloaded here. Install and mount
+# them explicitly according to docs/DEPENDENCY_MATRIX.md.
+RUN pip install --no-cache-dir -r requirements/smacv2.txt
+
+CMD ["bash"]

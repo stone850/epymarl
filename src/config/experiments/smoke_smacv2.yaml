@@ -1,0 +1,7 @@
+name: "smoke_smacv2"
+algorithm: "mappo"
+env_config: "sc2v2"
+seed: 0
+t_max: 1000
+test_nepisode: 2
+test_interval: 500

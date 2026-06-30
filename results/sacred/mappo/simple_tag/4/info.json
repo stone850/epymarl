@@ -1,0 +1,244 @@
+{
+  "advantage_mean": [
+    -0.015937437117099763,
+    0.010474075376987458,
+    -0.003933054208755493,
+    -0.011416708678007126
+  ],
+  "advantage_mean_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "agent_grad_norm": [
+    0.01986934430897236,
+    0.009886967949569225,
+    0.007411039434373379,
+    0.010245149955153465
+  ],
+  "agent_grad_norm_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "critic_grad_norm": [
+    0.09197133034467697,
+    0.06015544384717941,
+    0.022278953343629837,
+    0.06531820446252823
+  ],
+  "critic_grad_norm_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "critic_loss": [
+    0.0002823752292897552,
+    0.0001376114960294217,
+    4.861814159085043e-05,
+    0.0002063033462036401
+  ],
+  "critic_loss_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "ep_length_mean": [
+    10.0,
+    10.0,
+    10.0,
+    10.0
+  ],
+  "ep_length_mean_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "episode": [
+    3
+  ],
+  "episode_T": [
+    30
+  ],
+  "episode_limit_mean": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "episode_limit_mean_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "pg_loss": [
+    0.014310983940958977,
+    -0.011927837505936623,
+    0.0023101805709302425,
+    0.009750778786838055
+  ],
+  "pg_loss_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "pi_max": [
+    0.24331462383270264,
+    0.26154003143310545,
+    0.2671204090118408,
+    0.26585633754730226
+  ],
+  "pi_max_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "q_taken_mean": [
+    -0.008706413209438324,
+    -0.03531965017318726,
+    -0.020641835033893587,
+    0.003499732539057732
+  ],
+  "q_taken_mean_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    }
+  ],
+  "return_mean_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    }
+  ],
+  "return_std_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "target_mean": [
+    -0.024643848836421966,
+    -0.0248455747961998,
+    -0.02457489222288132,
+    -0.007916975766420364
+  ],
+  "target_mean_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "td_error_abs": [
+    0.015937437117099763,
+    0.010474075376987458,
+    0.005585523322224617,
+    0.011416708678007126
+  ],
+  "td_error_abs_T": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "test_ep_length_mean": [
+    10.0,
+    10.0
+  ],
+  "test_ep_length_mean_T": [
+    10,
+    40
+  ],
+  "test_episode_limit_mean": [
+    1.0,
+    1.0
+  ],
+  "test_episode_limit_mean_T": [
+    10,
+    40
+  ],
+  "test_return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    }
+  ],
+  "test_return_mean_T": [
+    10,
+    40
+  ],
+  "test_return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    }
+  ],
+  "test_return_std_T": [
+    10,
+    40
+  ]
+}

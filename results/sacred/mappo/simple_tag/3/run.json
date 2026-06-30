@@ -1,0 +1,145 @@
+{
+  "artifacts": [],
+  "command": "my_main",
+  "experiment": {
+    "base_dir": "/home/stone/opponent_modeling/gl-dgom-experiments/src",
+    "dependencies": [
+      "numpy==2.2.5",
+      "pyyaml==6.0.3",
+      "sacred==0.8.7",
+      "torch==2.5.1"
+    ],
+    "mainfile": "main.py",
+    "name": "pymarl",
+    "repositories": [
+      {
+        "commit": "76f888061700b3a778da72db139a0c9c5aeff848",
+        "dirty": true,
+        "url": "git@github.com:stone850/epymarl.git"
+      },
+      {
+        "commit": "76f888061700b3a778da72db139a0c9c5aeff848",
+        "dirty": true,
+        "url": "git@github.com:stone850/epymarl.git"
+      },
+      {
+        "commit": "76f888061700b3a778da72db139a0c9c5aeff848",
+        "dirty": true,
+        "url": "git@github.com:stone850/epymarl.git"
+      }
+    ],
+    "sources": [
+      [
+        "main.py",
+        "_sources/main_b2cc1db06d11795e4f8cf6a3b0165fa1.py"
+      ],
+      [
+        "run.py",
+        "_sources/run_29fd448eb2929a57e5fd2547c431175b.py"
+      ],
+      [
+        "utils/logging.py",
+        "_sources/logging_80685d67fab61f6e71e93fbe28085531.py"
+      ]
+    ]
+  },
+  "heartbeat": "2026-06-30T10:39:13.837847",
+  "host": {
+    "ENV": {},
+    "cpu": "Intel(R) Core(TM) i7-14700K",
+    "hostname": "kemove-Z790-UD",
+    "os": [
+      "Linux",
+      "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+    ],
+    "python_version": "3.10.20"
+  },
+  "meta": {
+    "command": "my_main",
+    "config_updates": {
+      "batch_size": 1,
+      "batch_size_run": 1,
+      "buffer_size": 1,
+      "env_args": {
+        "ego_agents": [
+          "adversary_0",
+          "adversary_1",
+          "adversary_2"
+        ],
+        "key": "simple_tag",
+        "opponent_agents": [
+          "agent_0"
+        ],
+        "opponent_policy": "random",
+        "scenario": "simple_tag",
+        "time_limit": 10
+      },
+      "learner_log_interval": 10,
+      "log_interval": 30,
+      "name": "smoke_mpe2",
+      "runner_log_interval": 10,
+      "save_model": false,
+      "seed": 0,
+      "t_max": 30,
+      "test_interval": 30,
+      "test_nepisode": 1,
+      "use_cuda": false,
+      "use_tensorboard": false,
+      "use_wandb": false
+    },
+    "named_configs": [],
+    "options": {
+      "--beat-interval": null,
+      "--capture": null,
+      "--comment": null,
+      "--debug": false,
+      "--enforce_clean": false,
+      "--file_storage": null,
+      "--force": false,
+      "--help": false,
+      "--id": null,
+      "--loglevel": null,
+      "--mongo_db": null,
+      "--name": null,
+      "--pdb": false,
+      "--print-config": false,
+      "--priority": null,
+      "--queue": false,
+      "--s3": null,
+      "--sql": null,
+      "--tiny_db": null,
+      "--unobserved": false,
+      "COMMAND": null,
+      "UPDATE": [
+        "name=smoke_mpe2",
+        "seed=0",
+        "use_cuda=False",
+        "use_tensorboard=False",
+        "use_wandb=False",
+        "save_model=False",
+        "batch_size_run=1",
+        "batch_size=1",
+        "buffer_size=1",
+        "t_max=30",
+        "test_nepisode=1",
+        "test_interval=30",
+        "log_interval=30",
+        "runner_log_interval=10",
+        "learner_log_interval=10",
+        "env_args.time_limit=10",
+        "env_args.scenario=simple_tag",
+        "env_args.key=simple_tag",
+        "env_args.ego_agents=[\"adversary_0\",\"adversary_1\",\"adversary_2\"]",
+        "env_args.opponent_agents=[\"agent_0\"]",
+        "env_args.opponent_policy=random"
+      ],
+      "help": false,
+      "with": true
+    }
+  },
+  "resources": [],
+  "result": null,
+  "start_time": "2026-06-30T10:39:12.222135",
+  "status": "COMPLETED",
+  "stop_time": "2026-06-30T10:39:13.834768"
+}
